@@ -1,0 +1,37 @@
+Employee_ID,Department,Feedback,Satisfaction_Rating,Work_Life_Balance,Years_At_Company,Date
+E001,IT,"I love my team and the projects are exciting. My manager is very supportive and I am learning a lot.",5,4,3,2026-01-10
+E002,IT,"Too many late night deployments and constant pressure. I feel exhausted and stressed all the time.",2,1,4,2026-01-18
+E003,IT,"The work is okay. Nothing special to report this month.",3,3,2,2026-02-05
+E004,IT,"Great learning opportunities and a friendly culture. Happy with the new tools we got.",4,4,1,2026-02-20
+E005,IT,"Poor communication from leadership and unclear goals. I am thinking about looking for other options.",2,2,5,2026-03-12
+E006,IT,"Excellent flexibility with remote work. I feel valued and my ideas are heard.",5,5,6,2026-04-08
+E007,HR,"The team is helpful and the environment is positive. I enjoy my daily work.",4,4,2,2026-01-14
+E008,HR,"Heavy workload and no recognition. I feel ignored and unappreciated by management.",2,2,3,2026-02-11
+E009,HR,"Good benefits and supportive colleagues. Satisfied with growth plans.",4,3,5,2026-03-02
+E010,HR,"Average experience. Meetings take too long but the tasks are manageable.",3,3,1,2026-03-25
+E011,HR,"Wonderful company culture and fair policies. I am proud to work here.",5,5,7,2026-04-19
+E012,HR,"Salary is low compared to the market and promotions are slow. Very frustrated.",2,3,4,2026-05-06
+E013,Sales,"Targets are unrealistic and the pressure is terrible. I feel burned out and want to quit.",1,1,2,2026-01-22
+E014,Sales,"Fantastic incentives and a motivating team lead. I am enjoying the challenge.",5,4,3,2026-02-09
+E015,Sales,"Long hours with weekend calls. Work life balance is bad and I am stressed.",2,1,5,2026-02-28
+E016,Sales,"The job is fine. Some weeks are busy and some are quiet.",3,3,1,2026-03-17
+E017,Sales,"Management does not listen and the commission structure is unfair. Disappointed.",2,2,3,2026-04-14
+E018,Sales,"Good training sessions and helpful mentors. I feel confident and supported.",4,4,2,2026-05-21
+E019,Finance,"Stable job and respectful colleagues. I appreciate the clear processes.",4,4,6,2026-01-12
+E020,Finance,"Month end deadlines are overwhelming and the software is outdated. Very tiring.",2,2,8,2026-02-16
+E021,Finance,"Nice team and good work environment. Happy with my manager.",4,5,3,2026-03-09
+E022,Finance,"It is an average workplace. Routine tasks and normal hours.",3,3,4,2026-04-02
+E023,Finance,"No growth opportunities and boring repetitive work. I feel stuck and unmotivated.",2,3,7,2026-05-13
+E024,Finance,"Excellent support from leadership and fair rewards. I am very satisfied.",5,4,5,2026-06-03
+E025,Marketing,"Creative freedom and an inspiring team. I love brainstorming new campaigns.",5,4,2,2026-01-27
+E026,Marketing,"Constant last minute changes and poor planning. It is frustrating and stressful.",2,2,3,2026-02-23
+E027,Marketing,"Good collaboration across teams and useful feedback. I feel appreciated.",4,4,4,2026-03-30
+E028,Marketing,"Neutral about the workplace. Some projects are interesting and some are dull.",3,3,2,2026-04-27
+E029,Marketing,"Budget cuts have made work difficult and morale is low. Unhappy with the direction.",2,3,6,2026-05-18
+E030,Marketing,"Supportive manager and flexible hours. Great place to grow my career.",5,5,1,2026-06-09
+E031,Operations,"Safe workplace and friendly supervisors. I am comfortable and satisfied here.",4,4,9,2026-01-30
+E032,Operations,"Understaffed teams and endless overtime. I am exhausted and angry about the schedule.",1,1,3,2026-02-25
+E033,Operations,"Training is helpful and the shifts are fair. Good experience overall.",4,4,2,2026-03-20
+E034,Operations,"The work is steady. Nothing much has changed recently.",3,3,5,2026-04-23
+E035,Operations,"Equipment is old and breaks often. Management ignores our complaints. Very disappointing.",2,2,4,2026-05-27
+E036,Operations,"Appreciate the new bonus scheme and the respectful team. Feeling motivated.",5,4,6,2026-06-15

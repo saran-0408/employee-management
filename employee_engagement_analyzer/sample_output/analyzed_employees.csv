@@ -1,0 +1,37 @@
+Employee_ID,Department,Feedback,Satisfaction_Rating,Work_Life_Balance,Years_At_Company,Date,Sentiment_Score,Sentiment,Engagement_Score,Engagement_Level,Risk_Score,Attrition_Risk
+E001,IT,I love my team and the projects are exciting. My manager is very supportive and I am learning a lot.,5,4,3,2026-01-10,0.8,Positive,85.0,High,15.0,Low
+E002,IT,Too many late night deployments and constant pressure. I feel exhausted and stressed all the time.,2,1,4,2026-01-18,-0.833,Negative,16.5,Low,100.0,High
+E003,IT,The work is okay. Nothing special to report this month.,3,3,2,2026-02-05,0.0,Neutral,47.0,Low,53.0,Medium
+E004,IT,Great learning opportunities and a friendly culture. Happy with the new tools we got.,4,4,1,2026-02-20,0.833,Positive,73.5,High,26.5,Low
+E005,IT,Poor communication from leadership and unclear goals. I am thinking about looking for other options.,2,2,5,2026-03-12,-0.667,Negative,25.0,Low,100.0,High
+E006,IT,Excellent flexibility with remote work. I feel valued and my ideas are heard.,5,5,6,2026-04-08,0.75,Positive,92.2,High,7.8,Low
+E007,HR,The team is helpful and the environment is positive. I enjoy my daily work.,4,4,2,2026-01-14,0.75,Positive,73.2,High,26.8,Low
+E008,HR,Heavy workload and no recognition. I feel ignored and unappreciated by management.,2,2,3,2026-02-11,-0.75,Negative,21.8,Low,100.0,High
+E009,HR,Good benefits and supportive colleagues. Satisfied with growth plans.,4,3,5,2026-03-02,0.8,Positive,72.0,High,28.0,Low
+E010,HR,Average experience. Meetings take too long but the tasks are manageable.,3,3,1,2026-03-25,0.0,Neutral,46.0,Low,54.0,Medium
+E011,HR,Wonderful company culture and fair policies. I am proud to work here.,5,5,7,2026-04-19,0.75,Positive,93.2,High,6.8,Low
+E012,HR,Salary is low compared to the market and promotions are slow. Very frustrated.,2,3,4,2026-05-06,-0.75,Negative,27.8,Low,92.2,High
+E013,Sales,Targets are unrealistic and the pressure is terrible. I feel burned out and want to quit.,1,1,2,2026-01-22,-0.833,Negative,4.5,Low,100.0,High
+E014,Sales,Fantastic incentives and a motivating team lead. I am enjoying the challenge.,5,4,3,2026-02-09,0.8,Positive,85.0,High,15.0,Low
+E015,Sales,Long hours with weekend calls. Work life balance is bad and I am stressed.,2,1,5,2026-02-28,-0.667,Negative,20.0,Low,100.0,High
+E016,Sales,The job is fine. Some weeks are busy and some are quiet.,3,3,1,2026-03-17,0.0,Neutral,46.0,Low,54.0,Medium
+E017,Sales,Management does not listen and the commission structure is unfair. Disappointed.,2,2,3,2026-04-14,-0.667,Negative,23.0,Low,100.0,High
+E018,Sales,Good training sessions and helpful mentors. I feel confident and supported.,4,4,2,2026-05-21,0.75,Positive,73.2,High,26.8,Low
+E019,Finance,Stable job and respectful colleagues. I appreciate the clear processes.,4,4,6,2026-01-12,0.75,Positive,77.2,High,22.8,Low
+E020,Finance,Month end deadlines are overwhelming and the software is outdated. Very tiring.,2,2,8,2026-02-16,-0.75,Negative,26.8,Low,98.2,High
+E021,Finance,Nice team and good work environment. Happy with my manager.,4,5,3,2026-03-09,0.75,Positive,79.2,High,20.8,Low
+E022,Finance,It is an average workplace. Routine tasks and normal hours.,3,3,4,2026-04-02,0.0,Neutral,49.0,Low,51.0,Medium
+E023,Finance,No growth opportunities and boring repetitive work. I feel stuck and unmotivated.,2,3,7,2026-05-13,-0.5,Negative,34.5,Low,85.5,High
+E024,Finance,Excellent support from leadership and fair rewards. I am very satisfied.,5,4,5,2026-06-03,0.8,Positive,87.0,High,13.0,Low
+E025,Marketing,Creative freedom and an inspiring team. I love brainstorming new campaigns.,5,4,2,2026-01-27,0.75,Positive,83.2,High,16.8,Low
+E026,Marketing,Constant last minute changes and poor planning. It is frustrating and stressful.,2,2,3,2026-02-23,-0.75,Negative,21.8,Low,100.0,High
+E027,Marketing,Good collaboration across teams and useful feedback. I feel appreciated.,4,4,4,2026-03-30,0.8,Positive,76.0,High,24.0,Low
+E028,Marketing,Neutral about the workplace. Some projects are interesting and some are dull.,3,3,2,2026-04-27,-0.5,Negative,39.5,Low,70.5,High
+E029,Marketing,Budget cuts have made work difficult and morale is low. Unhappy with the direction.,2,3,6,2026-05-18,-0.75,Negative,29.8,Low,90.2,High
+E030,Marketing,Supportive manager and flexible hours. Great place to grow my career.,5,5,1,2026-06-09,0.75,Positive,87.2,High,12.8,Low
+E031,Operations,Safe workplace and friendly supervisors. I am comfortable and satisfied here.,4,4,9,2026-01-30,0.8,Positive,81.0,High,19.0,Low
+E032,Operations,Understaffed teams and endless overtime. I am exhausted and angry about the schedule.,1,1,3,2026-02-25,-0.833,Negative,5.5,Low,100.0,High
+E033,Operations,Training is helpful and the shifts are fair. Good experience overall.,4,4,2,2026-03-20,0.75,Positive,73.2,High,26.8,Low
+E034,Operations,The work is steady. Nothing much has changed recently.,3,3,5,2026-04-23,0.0,Neutral,50.0,Medium,50.0,Medium
+E035,Operations,Equipment is old and breaks often. Management ignores our complaints. Very disappointing.,2,2,4,2026-05-27,-0.667,Negative,24.0,Low,100.0,High
+E036,Operations,Appreciate the new bonus scheme and the respectful team. Feeling motivated.,5,4,6,2026-06-15,0.75,Positive,87.2,High,12.8,Low

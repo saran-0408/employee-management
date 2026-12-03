@@ -1,0 +1,36 @@
+Section,Item,Value
+Summary,Total employees analyzed,36
+Summary,Average engagement score,53.8
+Summary,Average satisfaction rating,3.28
+Sentiment distribution,Positive,17 (47%)
+Sentiment distribution,Neutral,5 (14%)
+Sentiment distribution,Negative,14 (39%)
+Department engagement,Finance,58.95
+Department engagement,IT,56.53
+Department engagement,Marketing,56.25
+Department engagement,HR,55.67
+Department engagement,Operations,53.48
+Department engagement,Sales,41.95
+Attrition risk (estimate),High,14
+Attrition risk (estimate),Medium,5
+Attrition risk (estimate),Low,17
+High attrition-risk employees,E002,IT | engagement 16.5 | risk score 100.0
+High attrition-risk employees,E005,IT | engagement 25.0 | risk score 100.0
+High attrition-risk employees,E008,HR | engagement 21.8 | risk score 100.0
+High attrition-risk employees,E013,Sales | engagement 4.5 | risk score 100.0
+High attrition-risk employees,E015,Sales | engagement 20.0 | risk score 100.0
+High attrition-risk employees,E017,Sales | engagement 23.0 | risk score 100.0
+High attrition-risk employees,E032,Operations | engagement 5.5 | risk score 100.0
+High attrition-risk employees,E026,Marketing | engagement 21.8 | risk score 100.0
+High attrition-risk employees,E035,Operations | engagement 24.0 | risk score 100.0
+High attrition-risk employees,E020,Finance | engagement 26.8 | risk score 98.2
+High attrition-risk employees,E012,HR | engagement 27.8 | risk score 92.2
+High attrition-risk employees,E029,Marketing | engagement 29.8 | risk score 90.2
+High attrition-risk employees,E023,Finance | engagement 34.5 | risk score 85.5
+High attrition-risk employees,E028,Marketing | engagement 39.5 | risk score 70.5
+Key feedback insights,Insight 1,Highest engagement: Finance (59.0/100).
+Key feedback insights,Insight 2,Lowest engagement: Sales (42.0/100).
+Key feedback insights,Insight 3,"Common words in negative feedback: management, pressure, low."
+Key feedback insights,Insight 4,"Common words in positive feedback: good, helpful, new."
+Key feedback insights,Insight 5,28% of employees report poor work-life balance (rating 2 or below).
+Note,Disclaimer,"Attrition risk values are estimates, not guaranteed outcomes."
